@@ -1,0 +1,389 @@
+Collected results for 0 SCIDs
+SCID 77290100-225e-4768-9373-98164430a9f8 Failed (HTTP 404 NOT_FOUND): No body content
+SCID f0690100-328f-436c-bb82-081035dbbe3d Failed (HTTP 404 NOT_FOUND): No body content
+SCID 93ac0100-efec-488c-af85-e5850ff4b5bd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4fc10100-5f7a-4470-899b-280835760c07 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 0aae0100-6d93-4917-97e8-ec7f2c9cd077 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 99b80100-56eb-49c1-8a80-9e241c075e5d Failed (HTTP 404 NOT_FOUND): No body content
+SCID a6bd0100-47d9-4e33-a474-d2c7060b2394 Failed (HTTP 404 NOT_FOUND): No body content
+SCID e8e80100-1c04-410c-a9e5-41bc3a3a6568 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216c0100-d0fb-4c23-b0f1-b62c3748249e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1f2a0100-5366-49dd-b1ba-9f9b30492952 Failed (HTTP 404 NOT_FOUND): No body content
+Collected results for 0 SCIDs
+Collected results for 10 SCIDs
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"99b80100-56eb-49c1-8a80-9e241c075e5d","name":"MinutesPlayed","type":"Integer","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"e8e80100-1c04-410c-a9e5-41bc3a3a6568","name":"MinutesPlayed","type":"Integer","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"f0690100-328f-436c-bb82-081035dbbe3d","name":"MinutesPlayed","type":"Integer","value":"1003","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"4fc10100-5f7a-4470-899b-280835760c07","name":"MinutesPlayed","type":"Integer","value":"19","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"216c0100-d0fb-4c23-b0f1-b62c3748249e","name":"MinutesPlayed","type":"Integer","value":"21","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"0aae0100-6d93-4917-97e8-ec7f2c9cd077","name":"MinutesPlayed","type":"Integer","value":"238","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"1f2a0100-5366-49dd-b1ba-9f9b30492952","name":"MinutesPlayed","type":"Integer","value":"294","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"a6bd0100-47d9-4e33-a474-d2c7060b2394","name":"MinutesPlayed","type":"Integer","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"93ac0100-efec-488c-af85-e5850ff4b5bd","name":"MinutesPlayed","type":"Integer","value":"240","properties":{}}]}]}
+---
+Response: {"statlistscollection":[{"arrangebyfield":"xuid","arrangebyfieldid":"2535460683855149","stats":[{"xuid":"2535460683855149","scid":"77290100-225e-4768-9373-98164430a9f8","name":"MinutesPlayed","type":"Integer","value":"236","properties":{}}]}]}
+---
+Communication error for SCID 30fc0100-65ae-4183-99d9-9e2e1bc648e9: Connection reset
+SCID 00000000-0000-0000-0000-00006cfa0c1e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006afc1a16 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065116356 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 24bc0100-11ee-4685-ba2b-58512f7b04a4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4fc10100-5f7a-4470-899b-280835760c07 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 77290100-225e-4768-9373-98164430a9f8 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000068c80733 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000701717cd Failed (HTTP 404 NOT_FOUND): No body content
+SCID f0690100-328f-436c-bb82-081035dbbe3d Failed (HTTP 404 NOT_FOUND): No body content
+SCID 9cb20100-950b-4947-9136-00c40c9c495a Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065854e18 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 93ac0100-efec-488c-af85-e5850ff4b5bd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000075a75840 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4a150100-e68a-46e7-a2c6-271024455224 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006c9a2a6f Failed (HTTP 404 NOT_FOUND): No body content
+SCID e8e80100-1c04-410c-a9e5-41bc3a3a6568 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007a079e33 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006157edad Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000062928247 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000639aa8dd Failed (HTTP 404 NOT_FOUND): No body content
+SCID a8090100-8394-4014-9450-874b3705c68c Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000622ae6ae Failed (HTTP 404 NOT_FOUND): No body content
+SCID dfbb0100-969e-4c3a-8a86-b35320bbf1b4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID ef0f0100-252f-4970-ba29-a42b2182da30 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 6e0f0100-d102-4589-ae46-1e393c0cbf57 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006bfc574c Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006af6e7cc Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000060a80bc3 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000765b6743 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006d3ee1b1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 3cc60100-a7c2-43f9-9afb-d2ab5fc7da0b Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216f0100-158a-4bb5-a160-535d1a2d14e7 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 99b80100-56eb-49c1-8a80-9e241c075e5d Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000774f87f6 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216c0100-d0fb-4c23-b0f1-b62c3748249e Failed (HTTP 404 NOT_FOUND): No body content
+SCID ec420100-2a3a-4f1a-b315-2d373c6a8494 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007f5cfe40 Failed (HTTP 404 NOT_FOUND): No body content
+SCID a6bd0100-47d9-4e33-a474-d2c7060b2394 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 792f0100-94d9-44fd-be83-47e321699fb3 Failed (HTTP 404 NOT_FOUND): No body content
+SCID fe210100-b3ce-4b00-99d3-16ed30fcfdfa Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1f2a0100-5366-49dd-b1ba-9f9b30492952 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006487ea9e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 6b520100-c119-43f5-af7b-54af205138db Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000067b57dac Failed (HTTP 404 NOT_FOUND): No body content
+SCID 0aae0100-6d93-4917-97e8-ec7f2c9cd077 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000706750ce Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000079dbee96 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006acb5dee Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000067acc3cd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000061dac426 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006c7ed2a4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000062828430 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 68e10100-d8ff-4a9c-bb14-51ad032a9d73 Failed (HTTP 404 NOT_FOUND): No body content
+SCID da620100-a30f-4cc8-aaa3-efe70780915e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006fb261bb Failed (HTTP 404 NOT_FOUND): No body content
+SCID a2620100-32ea-4bfa-8762-7b460b169b7b Failed (HTTP 404 NOT_FOUND): No body content
+SCID 05f90100-f5c2-4821-8340-d1eb24f5a022 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007371d231 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007a1b9ff1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007b6d1531 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 09970100-73c3-46a1-909d-4c623cdacdc7 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000672e159e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007e566985 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065e58e89 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006571ddd1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 989f0100-3e73-4f6d-be1e-164a1afb7a95 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007eb1bbed Failed (HTTP 404 NOT_FOUND): No body content
+SCID 835f0100-7377-4a11-8808-577b2a7ca760 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1bae0100-40e9-45f5-a86e-ded12c56bd84 Failed (HTTP 404 NOT_FOUND): No body content
+SCID f5100100-4d42-475f-a70b-192335c01acd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006af6e7cc Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4fc10100-5f7a-4470-899b-280835760c07 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006cfa0c1e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 93ac0100-efec-488c-af85-e5850ff4b5bd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 77290100-225e-4768-9373-98164430a9f8 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000622ae6ae Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006157edad Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000639aa8dd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 0aae0100-6d93-4917-97e8-ec7f2c9cd077 Failed (HTTP 404 NOT_FOUND): No body content
+SCID f0690100-328f-436c-bb82-081035dbbe3d Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006afc1a16 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065116356 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 9cb20100-950b-4947-9136-00c40c9c495a Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000701717cd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 99b80100-56eb-49c1-8a80-9e241c075e5d Failed (HTTP 404 NOT_FOUND): No body content
+SCID 6e0f0100-d102-4589-ae46-1e393c0cbf57 Failed (HTTP 404 NOT_FOUND): No body content
+SCID dfbb0100-969e-4c3a-8a86-b35320bbf1b4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID ef0f0100-252f-4970-ba29-a42b2182da30 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4a150100-e68a-46e7-a2c6-271024455224 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000774f87f6 Failed (HTTP 404 NOT_FOUND): No body content
+SCID e8e80100-1c04-410c-a9e5-41bc3a3a6568 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 24bc0100-11ee-4685-ba2b-58512f7b04a4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID a8090100-8394-4014-9450-874b3705c68c Failed (HTTP 404 NOT_FOUND): No body content
+SCID 792f0100-94d9-44fd-be83-47e321699fb3 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000765b6743 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000075a75840 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1f2a0100-5366-49dd-b1ba-9f9b30492952 Failed (HTTP 404 NOT_FOUND): No body content
+SCID a6bd0100-47d9-4e33-a474-d2c7060b2394 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007a079e33 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000067b57dac Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000079dbee96 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216c0100-d0fb-4c23-b0f1-b62c3748249e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065854e18 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 3cc60100-a7c2-43f9-9afb-d2ab5fc7da0b Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006bfc574c Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000068c80733 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000062928247 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006acb5dee Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007f5cfe40 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000061dac426 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006d3ee1b1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000067acc3cd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000062828430 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000060a80bc3 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007b6d1531 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006c9a2a6f Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007e566985 Failed (HTTP 404 NOT_FOUND): No body content
+SCID ec420100-2a3a-4f1a-b315-2d373c6a8494 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006fb261bb Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065e58e89 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006571ddd1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006487ea9e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007371d231 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000672e159e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007eb1bbed Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006c7ed2a4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000706750ce Failed (HTTP 404 NOT_FOUND): No body content
+SCID 989f0100-3e73-4f6d-be1e-164a1afb7a95 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216f0100-158a-4bb5-a160-535d1a2d14e7 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 68e10100-d8ff-4a9c-bb14-51ad032a9d73 Failed (HTTP 404 NOT_FOUND): No body content
+SCID a2620100-32ea-4bfa-8762-7b460b169b7b Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1bae0100-40e9-45f5-a86e-ded12c56bd84 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 09970100-73c3-46a1-909d-4c623cdacdc7 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 05f90100-f5c2-4821-8340-d1eb24f5a022 Failed (HTTP 404 NOT_FOUND): No body content
+SCID f5100100-4d42-475f-a70b-192335c01acd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 6b520100-c119-43f5-af7b-54af205138db Failed (HTTP 404 NOT_FOUND): No body content
+SCID fe210100-b3ce-4b00-99d3-16ed30fcfdfa Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007a1b9ff1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID da620100-a30f-4cc8-aaa3-efe70780915e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 835f0100-7377-4a11-8808-577b2a7ca760 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006af6e7cc Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000622ae6ae Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006cfa0c1e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4fc10100-5f7a-4470-899b-280835760c07 Failed (HTTP 404 NOT_FOUND): No body content
+SCID f0690100-328f-436c-bb82-081035dbbe3d Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006afc1a16 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 93ac0100-efec-488c-af85-e5850ff4b5bd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006157edad Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065116356 Failed (HTTP 404 NOT_FOUND): No body content
+SCID ef0f0100-252f-4970-ba29-a42b2182da30 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 77290100-225e-4768-9373-98164430a9f8 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000075a75840 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000701717cd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 9cb20100-950b-4947-9136-00c40c9c495a Failed (HTTP 404 NOT_FOUND): No body content
+SCID e8e80100-1c04-410c-a9e5-41bc3a3a6568 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000774f87f6 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000765b6743 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 24bc0100-11ee-4685-ba2b-58512f7b04a4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1f2a0100-5366-49dd-b1ba-9f9b30492952 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 792f0100-94d9-44fd-be83-47e321699fb3 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007a079e33 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006acb5dee Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000639aa8dd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000068c80733 Failed (HTTP 404 NOT_FOUND): No body content
+SCID a8090100-8394-4014-9450-874b3705c68c Failed (HTTP 404 NOT_FOUND): No body content
+SCID dfbb0100-969e-4c3a-8a86-b35320bbf1b4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000079dbee96 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4a150100-e68a-46e7-a2c6-271024455224 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065854e18 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 6e0f0100-d102-4589-ae46-1e393c0cbf57 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000061dac426 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 99b80100-56eb-49c1-8a80-9e241c075e5d Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007f5cfe40 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 3cc60100-a7c2-43f9-9afb-d2ab5fc7da0b Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006c9a2a6f Failed (HTTP 404 NOT_FOUND): No body content
+SCID a6bd0100-47d9-4e33-a474-d2c7060b2394 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007b6d1531 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000067acc3cd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006fb261bb Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000060a80bc3 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216c0100-d0fb-4c23-b0f1-b62c3748249e Failed (HTTP 404 NOT_FOUND): No body content
+SCID ec420100-2a3a-4f1a-b315-2d373c6a8494 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000067b57dac Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007371d231 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006487ea9e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 0aae0100-6d93-4917-97e8-ec7f2c9cd077 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006571ddd1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000672e159e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 989f0100-3e73-4f6d-be1e-164a1afb7a95 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000062928247 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 68e10100-d8ff-4a9c-bb14-51ad032a9d73 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006d3ee1b1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID a2620100-32ea-4bfa-8762-7b460b169b7b Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216f0100-158a-4bb5-a160-535d1a2d14e7 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000706750ce Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006c7ed2a4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000062828430 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007eb1bbed Failed (HTTP 404 NOT_FOUND): No body content
+SCID fe210100-b3ce-4b00-99d3-16ed30fcfdfa Failed (HTTP 404 NOT_FOUND): No body content
+SCID 05f90100-f5c2-4821-8340-d1eb24f5a022 Failed (HTTP 404 NOT_FOUND): No body content
+SCID f5100100-4d42-475f-a70b-192335c01acd Failed (HTTP 404 NOT_FOUND): No body content
+SCID da620100-a30f-4cc8-aaa3-efe70780915e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007a1b9ff1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 09970100-73c3-46a1-909d-4c623cdacdc7 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007e566985 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006bfc574c Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1bae0100-40e9-45f5-a86e-ded12c56bd84 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065e58e89 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 6b520100-c119-43f5-af7b-54af205138db Failed (HTTP 404 NOT_FOUND): No body content
+SCID 835f0100-7377-4a11-8808-577b2a7ca760 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006af6e7cc Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4fc10100-5f7a-4470-899b-280835760c07 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006cfa0c1e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 93ac0100-efec-488c-af85-e5850ff4b5bd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000622ae6ae Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006157edad Failed (HTTP 404 NOT_FOUND): No body content
+SCID 77290100-225e-4768-9373-98164430a9f8 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000639aa8dd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006afc1a16 Failed (HTTP 404 NOT_FOUND): No body content
+SCID f0690100-328f-436c-bb82-081035dbbe3d Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065116356 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 0aae0100-6d93-4917-97e8-ec7f2c9cd077 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000701717cd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 9cb20100-950b-4947-9136-00c40c9c495a Failed (HTTP 404 NOT_FOUND): No body content
+SCID dfbb0100-969e-4c3a-8a86-b35320bbf1b4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 99b80100-56eb-49c1-8a80-9e241c075e5d Failed (HTTP 404 NOT_FOUND): No body content
+SCID ef0f0100-252f-4970-ba29-a42b2182da30 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 4a150100-e68a-46e7-a2c6-271024455224 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 6e0f0100-d102-4589-ae46-1e393c0cbf57 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000774f87f6 Failed (HTTP 404 NOT_FOUND): No body content
+SCID e8e80100-1c04-410c-a9e5-41bc3a3a6568 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000075a75840 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000765b6743 Failed (HTTP 404 NOT_FOUND): No body content
+SCID a6bd0100-47d9-4e33-a474-d2c7060b2394 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 24bc0100-11ee-4685-ba2b-58512f7b04a4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1f2a0100-5366-49dd-b1ba-9f9b30492952 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216c0100-d0fb-4c23-b0f1-b62c3748249e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 792f0100-94d9-44fd-be83-47e321699fb3 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000079dbee96 Failed (HTTP 404 NOT_FOUND): No body content
+SCID a8090100-8394-4014-9450-874b3705c68c Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000068c80733 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000067b57dac Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006acb5dee Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000062928247 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006bfc574c Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007a079e33 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000067acc3cd Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006d3ee1b1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065854e18 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 3cc60100-a7c2-43f9-9afb-d2ab5fc7da0b Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000061dac426 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006c9a2a6f Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007b6d1531 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000062828430 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007e566985 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007f5cfe40 Failed (HTTP 404 NOT_FOUND): No body content
+SCID ec420100-2a3a-4f1a-b315-2d373c6a8494 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000065e58e89 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-000060a80bc3 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006fb261bb Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006571ddd1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006487ea9e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007371d231 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000706750ce Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00006c7ed2a4 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-0000672e159e Failed (HTTP 404 NOT_FOUND): No body content
+SCID 989f0100-3e73-4f6d-be1e-164a1afb7a95 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 216f0100-158a-4bb5-a160-535d1a2d14e7 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 1bae0100-40e9-45f5-a86e-ded12c56bd84 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 68e10100-d8ff-4a9c-bb14-51ad032a9d73 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007eb1bbed Failed (HTTP 404 NOT_FOUND): No body content
+SCID a2620100-32ea-4bfa-8762-7b460b169b7b Failed (HTTP 404 NOT_FOUND): No body content
+SCID 05f90100-f5c2-4821-8340-d1eb24f5a022 Failed (HTTP 404 NOT_FOUND): No body content
+SCID f5100100-4d42-475f-a70b-192335c01acd Failed (HTTP 404 NOT_FOUND): No body content
+SCID fe210100-b3ce-4b00-99d3-16ed30fcfdfa Failed (HTTP 404 NOT_FOUND): No body content
+SCID 00000000-0000-0000-0000-00007a1b9ff1 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 6b520100-c119-43f5-af7b-54af205138db Failed (HTTP 404 NOT_FOUND): No body content
+SCID 09970100-73c3-46a1-909d-4c623cdacdc7 Failed (HTTP 404 NOT_FOUND): No body content
+SCID 835f0100-7377-4a11-8808-577b2a7ca760 Failed (HTTP 404 NOT_FOUND): No body content
+SCID da620100-a30f-4cc8-aaa3-efe70780915e Failed (HTTP 404 NOT_FOUND): No body content
+Communication error for SCID 00000000-0000-0000-0000-00006af6e7cc: Connection reset
+Communication error for SCID fe210100-b3ce-4b00-99d3-16ed30fcfdfa: Connection reset
+Communication error for SCID da620100-a30f-4cc8-aaa3-efe70780915e: Connection reset
+Communication error for SCID da620100-a30f-4cc8-aaa3-efe70780915e: Connection reset
+Communication error for SCID 00000000-0000-0000-0000-00006af6e7cc: Connection reset
+Communication error for SCID 00000000-0000-0000-0000-00006af6e7cc: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 4fc10100-5f7a-4470-899b-280835760c07: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006cfa0c1e: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 93ac0100-efec-488c-af85-e5850ff4b5bd: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-0000622ae6ae: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006157edad: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 77290100-225e-4768-9373-98164430a9f8: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-0000639aa8dd: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID f0690100-328f-436c-bb82-081035dbbe3d: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006afc1a16: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 0aae0100-6d93-4917-97e8-ec7f2c9cd077: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000065116356: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-0000701717cd: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID dfbb0100-969e-4c3a-8a86-b35320bbf1b4: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 9cb20100-950b-4947-9136-00c40c9c495a: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID ef0f0100-252f-4970-ba29-a42b2182da30: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 99b80100-56eb-49c1-8a80-9e241c075e5d: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 4a150100-e68a-46e7-a2c6-271024455224: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 6e0f0100-d102-4589-ae46-1e393c0cbf57: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-0000774f87f6: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID e8e80100-1c04-410c-a9e5-41bc3a3a6568: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000075a75840: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 24bc0100-11ee-4685-ba2b-58512f7b04a4: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-0000765b6743: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID a6bd0100-47d9-4e33-a474-d2c7060b2394: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 792f0100-94d9-44fd-be83-47e321699fb3: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 1f2a0100-5366-49dd-b1ba-9f9b30492952: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID a8090100-8394-4014-9450-874b3705c68c: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 216c0100-d0fb-4c23-b0f1-b62c3748249e: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000067b57dac: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000079dbee96: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00007a079e33: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000068c80733: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006acb5dee: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000062928247: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000065854e18: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006bfc574c: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006d3ee1b1: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000067acc3cd: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 3cc60100-a7c2-43f9-9afb-d2ab5fc7da0b: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000062828430: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000061dac426: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00007f5cfe40: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00007b6d1531: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006c9a2a6f: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000060a80bc3: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00007e566985: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID ec420100-2a3a-4f1a-b315-2d373c6a8494: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-000065e58e89: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00007371d231: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006fb261bb: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-0000672e159e: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006571ddd1: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006487ea9e: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-0000706750ce: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00006c7ed2a4: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00007eb1bbed: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 216f0100-158a-4bb5-a160-535d1a2d14e7: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 989f0100-3e73-4f6d-be1e-164a1afb7a95: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 1bae0100-40e9-45f5-a86e-ded12c56bd84: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 68e10100-d8ff-4a9c-bb14-51ad032a9d73: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID a2620100-32ea-4bfa-8762-7b460b169b7b: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 05f90100-f5c2-4821-8340-d1eb24f5a022: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID f5100100-4d42-475f-a70b-192335c01acd: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 00000000-0000-0000-0000-00007a1b9ff1: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 6b520100-c119-43f5-af7b-54af205138db: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID fe210100-b3ce-4b00-99d3-16ed30fcfdfa: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 09970100-73c3-46a1-909d-4c623cdacdc7: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID da620100-a30f-4cc8-aaa3-efe70780915e: Failed to resolve 'userstats.xboxlive.com' [A(1)]
+Communication error for SCID 835f0100-7377-4a11-8808-577b2a7ca760: Failed to resolve 'userstats.xboxlive.com' [A(1)]

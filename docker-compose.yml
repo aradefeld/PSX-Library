@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  xbox_postgres:
+    image: postgres:15
+    container_name: xbox_postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-xbox_database}
+      POSTGRES_USER: ${POSTGRES_USER:-${DB_USERNAME:-xbox_user}}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-${DB_PASSWORD:?Set POSTGRES_PASSWORD or DB_PASSWORD in .env}}
+    ports:
+      - "5432:5432"
+    volumes:
+      - xbox_postgres_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/01_init.sql:ro
+    restart: unless-stopped
+
+  xbox_pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: xbox_pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL:-admin@xbox.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD:?Set PGADMIN_DEFAULT_PASSWORD in .env}
+    ports:
+      - "5050:80"
+    depends_on:
+      - xbox_postgres
+    restart: unless-stopped
+
+volumes:
+  xbox_postgres_data:

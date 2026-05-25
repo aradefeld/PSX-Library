@@ -1,0 +1,79 @@
+.green-hero-gradient {
+  position: relative;
+  background: #000000;
+}
+
+.green-hero-gradient::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    /* Blue steam clouds */
+    radial-gradient(ellipse 80% 60% at 15% 20%, rgba(29, 78, 216, 0.18) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 50% at 85% 15%, rgba(37, 99, 235, 0.14) 0%, transparent 50%),
+    radial-gradient(ellipse 70% 55% at 70% 80%, rgba(59, 130, 246, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 30% 75%, rgba(96, 165, 250, 0.08) 0%, transparent 50%),
+    /* Xbox green accents */
+    radial-gradient(circle at 50% 40%, rgba(34, 197, 94, 0.10) 0%, transparent 45%),
+    radial-gradient(circle at 80% 55%, rgba(22, 163, 74, 0.08) 0%, transparent 40%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Animated steam drift layer */
+.green-hero-gradient::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    radial-gradient(ellipse 90% 40% at 60% 10%, rgba(30, 64, 175, 0.10) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 45% at 10% 60%, rgba(59, 130, 246, 0.08) 0%, transparent 55%);
+  pointer-events: none;
+  z-index: 0;
+  animation: steamDrift 18s ease-in-out infinite alternate;
+}
+
+@keyframes steamDrift {
+  0%   { opacity: 0.7; transform: translateY(0px) scale(1); }
+  50%  { opacity: 1;   transform: translateY(-12px) scale(1.03); }
+  100% { opacity: 0.7; transform: translateY(4px) scale(0.98); }
+}
+
+.green-hero-gradient > * {
+  position: relative;
+  z-index: 1;
+}
+
+.green-gradient-overlay {
+  background:
+    linear-gradient(135deg, rgba(29, 78, 216, 0.10) 0%, transparent 45%),
+    linear-gradient(225deg, rgba(34, 197, 94, 0.08) 0%, transparent 50%),
+    linear-gradient(315deg, rgba(59, 130, 246, 0.06) 0%, transparent 45%),
+    #000000;
+}
+
+.text-green-500 {
+  color: #22c55e;
+}
+
+.bg-green-500 {
+  background-color: #22c55e;
+}
+
+.bg-green-600 {
+  background-color: #16a34a;
+}
+
+.hover\:bg-green-700:hover {
+  background-color: #15803d;
+}
+
+.border-green-500 {
+  border-color: #22c55e;
+}

@@ -1,0 +1,45 @@
+# Environment & secrets
+.env
+.env.*
+.env.local
+*.env.local
+
+# Spring Boot local overrides (may contain credentials)
+**/application-local.properties
+**/application-local.yml
+**/application-local.yaml
+
+# Credentials
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Dependencies
+node_modules/
+
+# Build output
+backend/target/
+frontend/dist/
+frontend/dist-ssr/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+
+# Debug / scratch data
+titlehub_response.json
+userstats_debug.log

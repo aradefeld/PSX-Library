@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+@import "./styles/gradients.css";
+@import "./styles/components.css";
+@import "./styles/animations.css";
+@import "./styles/responsive.css";
+
+@theme {
+    --font-poppins: "Poppins", sans-serif;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Base styles */
+html {
+  background-color: #000000;
+}
+
+body {
+  @apply bg-black text-white text-sm font-poppins antialiased;
+  min-height: 100vh;
+  background-color: #000000 !important;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+button {
+  @apply cursor-pointer;
+}
+
+.friends-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(34 197 94 / 0.4) rgb(0 0 0 / 0.3);
+}
+.friends-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.friends-scroll::-webkit-scrollbar-track {
+  background: rgb(0 0 0 / 0.3);
+  border-radius: 3px;
+}
+.friends-scroll::-webkit-scrollbar-thumb {
+  background: rgb(34 197 94 / 0.5);
+  border-radius: 3px;
+}
+.friends-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgb(34 197 94 / 0.7);
+}
+
+/* Hide scrollbar while keeping scroll functionality */
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+  opacity: 0;
+}
+
+.achievement-unlocked {
+  position: relative;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(34, 197, 94, 0.15);
+  overflow: hidden;
+}
+
+.achievement-unlocked::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(34, 197, 94, 0.03) 0%,
+    rgba(34, 197, 94, 0.1) 40%,
+    rgba(34, 197, 94, 0.08) 60%,
+    rgba(34, 197, 94, 0.03) 100%
+  );
+  pointer-events: none;
+}
